@@ -4,7 +4,7 @@
   "name": "Dolphin Emulator",
   "description": "Play GameCube and Wii games with Dolphin.",
   "version": "2512",
-  "image": "ghcr.io/containerpak/dolphin-emu@sha256:262e8deccd684ea2a1633d040adacf612eb7e86713adbe4c2b5d55fb1d409102",
+  "image": "ghcr.io/containerpak/dolphin-emu@sha256:3b68892662946b9b0f9aca8a35b21aa6b8489720408a6a796d46e2c8e99fb203",
   "binaries": [
     "/usr/games/dolphin-emu"
   ],
